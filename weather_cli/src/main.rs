@@ -2,7 +2,7 @@ use std::io;
 use serde::Deserialize;
 use colored::*;
 
-
+//https://www.youtube.com/watch?v=kV4a_fOGVQg
 //Struct to deserialize json response from openWeatherMapApi: 24d45ba796aaf95ffd6e715f1a33bf7d
 #[derive(Deserialize, Debug)]
 struct WeatherResponse {
